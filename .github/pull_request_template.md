@@ -4,16 +4,19 @@ What changed, what tests passed and what remains unverified?
 
 ## Capability review
 
-For an internal refactor with no operating impact, give a one-line reason.
-Otherwise complete these items. Use the private handoff for sensitive details.
+For unrelated changes, write “Not applicable” and a reason. For a skill,
+workflow or supporting file with no operating impact, record the ID or path,
+the reason and the evidence-only tier. No approval draft is needed.
 
-- Existing capability ID or path, business context and outcome
-- Changed inputs, outputs, checks, permissions, triggers or recovery
-- Reuse assessment and what stays specific to this business
-- Second use case, required adaptation and acceptance test
-- Test evidence, remaining limits and post-merge owner
-- Primary and supporting paths, existing ID or proposed new capability
-- Register handling (evidence only, amendment or explicit decision) and why
+For an operating change, include the following in the PR or private handoff.
+Keep all client evidence, private details and credentials out of the PR.
+Use a safe test summary here. Never include credentials in a handoff.
 
-After merge, verify the final diff and landed SHA. Follow CLAUDE.md to check
-for an existing receipt and apply the register approval tiers.
+- Existing ID or proposed capability, outcome, primary and supporting paths
+- Changes to inputs, outputs, checks, permissions, triggers or recovery
+- Approval tier (amendment or explicit decision) and why
+- Reuse assessment, what stays local, second use case and acceptance test
+- Verification summary, remaining limits and post-merge owner
+
+After merge, verify the landed SHA and final paths. Check for an existing
+receipt and follow the register approval tiers in CLAUDE.md.

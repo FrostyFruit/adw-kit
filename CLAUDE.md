@@ -15,8 +15,9 @@ requires its own review. Keep local changes separate from merged changes.
 
 ### Register approval tiers
 
-- Automatic evidence only. Record verified source changes. Refresh a stale
-  checksum only if the underlying records have not changed.
+- Automatic evidence only. Record verified source changes without an
+  approval draft. Only the authorised register process may refresh a stale
+  checksum after verifying the underlying records have not changed.
 - Changed behaviour. Draft the change for the register owner. Apply it once
   the responsible maintainer approves the specific summary or batch.
 - Explicit decision. Hold new capabilities, adoption elsewhere, permissions,
