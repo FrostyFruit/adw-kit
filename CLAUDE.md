@@ -15,13 +15,20 @@ requires its own review. Keep local changes separate from merged changes.
 
 ### Register approval tiers
 
-- Automatic evidence only. Record verified source changes without an
-  approval draft. Only the authorised register process may refresh a stale
-  checksum after verifying the underlying records have not changed.
-- Changed behaviour. Draft the change for the register owner. Apply it once
-  the responsible maintainer approves the specific summary or batch.
-- Explicit decision. Hold new capabilities, adoption elsewhere, permissions,
-  spend, publishing, retirement and status changes for approval and proof.
+Use the first matching tier. Unclear cases stay with the register owner.
+
+1. **Explicit decision.** Draft for specific approval by the responsible maintainer before
+   a new skill or capability, adoption in another business, a permissions,
+   spend, publishing or trigger change, retirement or any status, health
+   or maturity change. This applies even with no change to operating steps.
+   Include the evidence needed for the decision.
+2. **Amendment.** Draft all other operating changes for the responsible maintainer to
+   approve individually or in a batch before recording them.
+3. **Evidence only.** When neither approval rule applies and the operating
+   contract is unchanged, record verified evidence and the reason without
+   an approval draft. Only the authorised register process may refresh a
+   stale checksum, after verifying identical underlying records. Evidence
+   of a merge alone never proves a successful run.
 
 A merge only establishes source history. Never infer deployment or execution
 from a commit. Do not edit generated exports in isolation.
